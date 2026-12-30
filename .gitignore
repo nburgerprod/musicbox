@@ -1,0 +1,7 @@
+node_modules
+dist
+dev-dist
+test-results
+*.local
+# Phone photos carry GPS location data; keep them out of the repository.
+IMG_*
